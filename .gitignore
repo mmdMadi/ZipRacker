@@ -1,0 +1,6 @@
+*.zip
+temp_extract/
+.vscode/
+passwords.txt
+__pycache__/
+*.pyc
